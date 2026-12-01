@@ -28,7 +28,7 @@ window.SHAKYNEE_CONFIG = {
       label: "Support Me (Sociabuzz)",
       url: "https://sociabuzz.com/suryaajasih_04/tribe",
     },
-    { id: "discord", label: "Discord", url: "https://discord.gg/VWg4jhgg8" },
+    { id: "discord", label: "Discord", url: "https://discord.com/invite/hPj43kAZqY" },
     {
       id: "tiktok",
       label: "TikTok",
